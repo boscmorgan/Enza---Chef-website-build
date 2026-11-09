@@ -142,6 +142,61 @@
       "price": "75",
       "image": "/images/photo_5944755683297267397_y.jpg",
       "sold_out": false
+    },
+    {
+      "title_it": "Non si butta niente!",
+      "title_en": "Nothing goes to waste!",
+      "date": "2026-12-02T19:00",
+      "location": "Su.go Supper to Go,  Via Pomeria, 84 - Prato",
+      "description_it": "Una lezione pratica per dare nuova vita a bucce, scarti e pane vecchio",
+      "description_en": "A hands-on workshop to give a new lease of life to peels, scraps, and stale bread",
+      "price": "60",
+      "image": "/images/wokchop.jpeg",
+      "sold_out": false
+    },
+    {
+      "title_it": "Natale Vegetale",
+      "title_en": "Vegan Christmas",
+      "date": "2026-11-24T18:30",
+      "location": "Circolo Ricreativo Le Vie Nuove, Via Giannotti 19, Firenze",
+      "description_it": "Idee per la tavola nei giorni di festa",
+      "description_en": "Ideas for the table during the holidays",
+      "price": "60",
+      "image": "/images/FOTO/IMPIATTAMENTO_TORTELLI_2.webp",
+      "sold_out": false
+    },
+    {
+      "title_it": "Biscotti senza latte e uova",
+      "title_en": "Dairy free cookies",
+      "date": "2026-12-19T16:30",
+      "location": "Circolo Ricreativo Le Vie Nuove, Via Giannotti 19, Firenze",
+      "description_it": "Biscottini 100% Vegetali per regali di Natale autoprodotti e consapevoli",
+      "description_en": "100% Plant-Based Cookies for Self-Made and Conscious Christmas Gifts",
+      "price": "60",
+      "image": "/images/FOTO/CORSI_TAVOLA_COLAZIONE_2.webp",
+      "sold_out": false
+    },
+    {
+      "title_it": "Non è la Solita Minestra!",
+      "title_en": "An Unusual Soup!",
+      "date": "2027-01-12T18:30",
+      "location": "Circolo Ricreativo Le Vie Nuove, Via Giannotti 19, Firenze",
+      "description_it": "Zuppe e Vellutate per coccolarsi con il freddo",
+      "description_en": "Soups and Veloutés to pamper yourself in the cold",
+      "price": "60",
+      "image": "/images/20260121_153940.jpg",
+      "sold_out": false
+    },
+    {
+      "title_it": "Schiscetta Remix",
+      "title_en": "Lunch Box Remic",
+      "date": "2027-01-23T16:30",
+      "location": "Circolo Ricreativo Le Vie Nuove, Via Giannotti 19, Firenze",
+      "description_it": "Ricette colorate per il pasto fuori casa",
+      "description_en": "Full of colors recepisc for your lunchbox",
+      "price": "60",
+      "image": "/images/FOTO/CORSO_CLOSE_UP_MELANZANE_2.webp",
+      "sold_out": false
     }
   ]
 }

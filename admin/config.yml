@@ -26,8 +26,7 @@ collections:
             widget: "list"
             summary: "{{title_it}} — {{date}}"
             fields:
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
               # Salvato come "2026-09-05T16:30" — sempre ora italiana, senza fuso.
               # Determina se il corso finisce fra i "Prossimi" o fra i "Passati".
               - label: "Data e ora"
@@ -44,8 +43,7 @@ collections:
                 required: false
                 default: "Pasticceria Buonamici, Via dell'Orto 31r, Firenze"
                 hint: "Lascia l'indirizzo completo: compare sotto al titolo nella scheda."
-              - { label: "Descrizione (IT)", name: "description_it", widget: "text" }
-              - { label: "Descrizione (EN)", name: "description_en", widget: "text" }
+              - { label: "Descrizione", name: "description_it", widget: "text" }
               # Solo il numero: il simbolo € lo aggiunge il sito, così tutte le
               # schede sono uguali. Lascia vuoto se il prezzo non è ancora deciso.
               - label: "Prezzo"
@@ -99,11 +97,9 @@ collections:
             summary: "{{fields.name}} — {{fields.role_it}}"
             hint: "Trascina per riordinare: appaiono nel carosello in quest'ordine."
             fields:
-              - { label: "Recensione (IT)", name: "quote_it", widget: "text", hint: "Tienila breve: 1-2 frasi stanno meglio nella scheda." }
-              - { label: "Recensione (EN)", name: "quote_en", widget: "text", required: false, hint: "Se vuota, viene mostrata quella italiana." }
+              - { label: "Recensione", name: "quote_it", widget: "text", hint: "Tienila breve: 1-2 frasi stanno meglio nella scheda." }
               - { label: "Nome", name: "name", widget: "string" }
-              - { label: "Ruolo / descrizione (IT)", name: "role_it", widget: "string", required: false, hint: "Es. appassionata di cucina, musicista, turista, ristoratore." }
-              - { label: "Ruolo / descrizione (EN)", name: "role_en", widget: "string", required: false }
+              - { label: "Ruolo / descrizione", name: "role_it", widget: "string", required: false, hint: "Es. appassionata di cucina, musicista, turista, ristoratore." }
               - { label: "Foto (tonda)", name: "image", widget: "image", required: false, hint: "Facoltativa: senza foto compaiono le iniziali. Meglio una foto quadrata." }
               - { label: "Nascondi", name: "hidden", widget: "boolean", default: false, required: false, hint: "Attiva per togliere la recensione dal sito senza cancellarla." }
 
@@ -138,17 +134,15 @@ collections:
                   - { label: "Correzioni", value: "correzioni" }
                   - { label: "Online", value: "online" }
                 hint: "Facoltativa: è il colore/pallino accanto alla data."
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string", required: false, hint: "Se vuoto, viene mostrato quello italiano." }
-              - { label: "Descrizione (IT)", name: "body_it", widget: "text" }
-              - { label: "Descrizione (EN)", name: "body_en", widget: "text", required: false, hint: "Se vuota, viene mostrata quella italiana." }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Descrizione", name: "body_it", widget: "text" }
               - { label: "Nascondi", name: "hidden", widget: "boolean", default: false, required: false, hint: "Attiva per togliere l'aggiornamento dalla pagina senza cancellarlo." }
 
   - name: "copy"
     label: "Testi del sito"
     files:
       - name: "copy"
-        label: "Tutti i testi (IT + EN)"
+        label: "Tutti i testi"
         file: "content/copy.json"
         fields:
           - name: "hero"
@@ -156,181 +150,123 @@ collections:
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Sottotitolo in alto (IT)", name: "kicker_it", widget: "string" }
-              - { label: "Sottotitolo in alto (EN)", name: "kicker_en", widget: "string" }
-              - { label: "Presentazione — inizio (IT)", name: "lead_intro_it", widget: "text" }
-              - { label: "Presentazione — inizio (EN)", name: "lead_intro_en", widget: "text" }
-              - { label: "Presentazione — frase in grassetto (IT)", name: "lead_bold_it", widget: "string" }
-              - { label: "Presentazione — frase in grassetto (EN)", name: "lead_bold_en", widget: "string" }
-              - { label: "Presentazione — seguito (IT)", name: "lead_rest_it", widget: "text" }
-              - { label: "Presentazione — seguito (EN)", name: "lead_rest_en", widget: "text" }
-              - { label: "Bottone (IT)", name: "cta_it", widget: "string" }
-              - { label: "Bottone (EN)", name: "cta_en", widget: "string" }
-              - { label: "Adesivo sulla foto (IT)", name: "sticker_it", widget: "string" }
-              - { label: "Adesivo sulla foto (EN)", name: "sticker_en", widget: "string" }
+              - { label: "Sottotitolo in alto", name: "kicker_it", widget: "string" }
+              - { label: "Presentazione — inizio", name: "lead_intro_it", widget: "text" }
+              - { label: "Presentazione — frase in grassetto", name: "lead_bold_it", widget: "string" }
+              - { label: "Presentazione — seguito", name: "lead_rest_it", widget: "text" }
+              - { label: "Bottone", name: "cta_it", widget: "string" }
+              - { label: "Adesivo sulla foto", name: "sticker_it", widget: "string" }
 
           - name: "corsi"
             label: "Sezione Corsi"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Primo paragrafo (IT)", name: "lead_it", widget: "text" }
-              - { label: "Primo paragrafo (EN)", name: "lead_en", widget: "text" }
-              - { label: "Secondo paragrafo (IT)", name: "body_it", widget: "text" }
-              - { label: "Secondo paragrafo (EN)", name: "body_en", widget: "text" }
-              - { label: "Testo espandibile (IT)", name: "more_it", widget: "text" }
-              - { label: "Testo espandibile (EN)", name: "more_en", widget: "text" }
-              - { label: "Bottone calendario (IT)", name: "cta_calendar_it", widget: "string" }
-              - { label: "Bottone calendario (EN)", name: "cta_calendar_en", widget: "string" }
-              - { label: "Bottone contatti (IT)", name: "cta_contact_it", widget: "string" }
-              - { label: "Bottone contatti (EN)", name: "cta_contact_en", widget: "string" }
-              - { label: "Bottone newsletter (IT)", name: "cta_newsletter_it", widget: "string" }
-              - { label: "Bottone newsletter (EN)", name: "cta_newsletter_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Primo paragrafo", name: "lead_it", widget: "text" }
+              - { label: "Secondo paragrafo", name: "body_it", widget: "text" }
+              - { label: "Testo espandibile", name: "more_it", widget: "text" }
+              - { label: "Bottone calendario", name: "cta_calendar_it", widget: "string" }
+              - { label: "Bottone contatti", name: "cta_contact_it", widget: "string" }
+              - { label: "Bottone newsletter", name: "cta_newsletter_it", widget: "string" }
 
           - name: "calendario"
             label: "Calendario corsi (intestazione)"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Sottotitolo (IT)", name: "sub_it", widget: "text" }
-              - { label: "Sottotitolo (EN)", name: "sub_en", widget: "text" }
-              - { label: "Linguetta \"prossimi corsi\" (IT)", name: "tab_upcoming_it", widget: "string", required: false, default: "Prossimi" }
-              - { label: "Linguetta \"prossimi corsi\" (EN)", name: "tab_upcoming_en", widget: "string", required: false, default: "Upcoming" }
-              - { label: "Linguetta \"corsi passati\" (IT)", name: "tab_past_it", widget: "string", required: false, default: "Passati" }
-              - { label: "Linguetta \"corsi passati\" (EN)", name: "tab_past_en", widget: "string", required: false, default: "Past" }
-              - { label: "Etichetta sul primo corso in programma (IT)", name: "next_badge_it", widget: "string", required: false, default: "Il prossimo" }
-              - { label: "Etichetta sul primo corso in programma (EN)", name: "next_badge_en", widget: "string", required: false, default: "Next up" }
-              - { label: "Fascia corso pieno (IT)", name: "sold_out_badge_it", widget: "string", required: false, default: "Sold out" }
-              - { label: "Fascia corso pieno (EN)", name: "sold_out_badge_en", widget: "string", required: false, default: "Sold out" }
-              - { label: "Bottone contatti nella scheda corso (IT)", name: "cta_contact_it", widget: "string" }
-              - { label: "Bottone contatti nella scheda corso (EN)", name: "cta_contact_en", widget: "string" }
-              - { label: "Messaggio se nessun corso in programma (IT)", name: "empty_it", widget: "text" }
-              - { label: "Messaggio se nessun corso in programma (EN)", name: "empty_en", widget: "text" }
-              - { label: "Messaggio se non c'è ancora un archivio (IT)", name: "empty_past_it", widget: "text", required: false, default: "Non c'è ancora un archivio di corsi passati." }
-              - { label: "Messaggio se non c'è ancora un archivio (EN)", name: "empty_past_en", widget: "text", required: false, default: "No past classes yet." }
-              - { label: "Bottone \"avvisami\" se nessun corso (IT)", name: "cta_notify_it", widget: "string" }
-              - { label: "Bottone \"avvisami\" se nessun corso (EN)", name: "cta_notify_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Sottotitolo", name: "sub_it", widget: "text" }
+              - { label: "Linguetta \"prossimi corsi\"", name: "tab_upcoming_it", widget: "string", required: false, default: "Prossimi" }
+              - { label: "Linguetta \"corsi passati\"", name: "tab_past_it", widget: "string", required: false, default: "Passati" }
+              - { label: "Etichetta sul primo corso in programma", name: "next_badge_it", widget: "string", required: false, default: "Il prossimo" }
+              - { label: "Fascia corso pieno", name: "sold_out_badge_it", widget: "string", required: false, default: "Sold out" }
+              - { label: "Bottone contatti nella scheda corso", name: "cta_contact_it", widget: "string" }
+              - { label: "Messaggio se nessun corso in programma", name: "empty_it", widget: "text" }
+              - { label: "Messaggio se non c'è ancora un archivio", name: "empty_past_it", widget: "text", required: false, default: "Non c'è ancora un archivio di corsi passati." }
+              - { label: "Bottone \"avvisami\" se nessun corso", name: "cta_notify_it", widget: "string" }
 
           - name: "chi_sono"
             label: "Chi Sono"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Presentazione (IT)", name: "intro_it", widget: "text" }
-              - { label: "Presentazione (EN)", name: "intro_en", widget: "text" }
-              - { label: "Testo espandibile 1 (IT)", name: "more1_it", widget: "text" }
-              - { label: "Testo espandibile 1 (EN)", name: "more1_en", widget: "text" }
-              - { label: "Testo espandibile 2 (IT)", name: "more2_it", widget: "text" }
-              - { label: "Testo espandibile 2 (EN)", name: "more2_en", widget: "text" }
-              - { label: "Bottone (IT)", name: "cta_it", widget: "string" }
-              - { label: "Bottone (EN)", name: "cta_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Presentazione", name: "intro_it", widget: "text" }
+              - { label: "Testo espandibile 1", name: "more1_it", widget: "text" }
+              - { label: "Testo espandibile 2", name: "more2_it", widget: "text" }
+              - { label: "Bottone", name: "cta_it", widget: "string" }
 
           - name: "servizi"
             label: "Altri Servizi"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Sottotitolo (IT)", name: "sub_it", widget: "string" }
-              - { label: "Sottotitolo (EN)", name: "sub_en", widget: "string" }
-              - { label: "Card 1 — Titolo (IT)", name: "card1_title_it", widget: "string" }
-              - { label: "Card 1 — Titolo (EN)", name: "card1_title_en", widget: "string" }
-              - { label: "Card 1 — Testo (IT)", name: "card1_body_it", widget: "text" }
-              - { label: "Card 1 — Testo (EN)", name: "card1_body_en", widget: "text" }
-              - { label: "Card 1 — Bottone (IT)", name: "card1_cta_it", widget: "string" }
-              - { label: "Card 1 — Bottone (EN)", name: "card1_cta_en", widget: "string" }
-              - { label: "Card 2 — Titolo (IT)", name: "card2_title_it", widget: "string" }
-              - { label: "Card 2 — Titolo (EN)", name: "card2_title_en", widget: "string" }
-              - { label: "Card 2 — Testo (IT)", name: "card2_body_it", widget: "text" }
-              - { label: "Card 2 — Testo (EN)", name: "card2_body_en", widget: "text" }
-              - { label: "Card 2 — Bottone (IT)", name: "card2_cta_it", widget: "string" }
-              - { label: "Card 2 — Bottone (EN)", name: "card2_cta_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Sottotitolo", name: "sub_it", widget: "string" }
+              - { label: "Card 1 — Titolo", name: "card1_title_it", widget: "string" }
+              - { label: "Card 1 — Testo", name: "card1_body_it", widget: "text" }
+              - { label: "Card 1 — Bottone", name: "card1_cta_it", widget: "string" }
+              - { label: "Card 2 — Titolo", name: "card2_title_it", widget: "string" }
+              - { label: "Card 2 — Testo", name: "card2_body_it", widget: "text" }
+              - { label: "Card 2 — Bottone", name: "card2_cta_it", widget: "string" }
 
           - name: "biografia"
             label: "Biografia"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
               - name: "timeline"
                 label: "Tappe del percorso"
                 widget: "list"
                 summary: "{{year_it}} — {{title_it}}"
                 fields:
-                  - { label: "Etichetta / anno (IT)", name: "year_it", widget: "string" }
-                  - { label: "Etichetta / anno (EN)", name: "year_en", widget: "string" }
-                  - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-                  - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-                  - { label: "Testo (IT)", name: "text_it", widget: "text" }
-                  - { label: "Testo (EN)", name: "text_en", widget: "text" }
+                  - { label: "Etichetta / anno", name: "year_it", widget: "string" }
+                  - { label: "Titolo", name: "title_it", widget: "string" }
+                  - { label: "Testo", name: "text_it", widget: "text" }
 
           - name: "recensioni"
             label: "Recensioni (intestazione)"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Sottotitolo (IT)", name: "sub_it", widget: "text" }
-              - { label: "Sottotitolo (EN)", name: "sub_en", widget: "text" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Sottotitolo", name: "sub_it", widget: "text" }
 
           - name: "contatti"
             label: "Contatti"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Testo introduttivo (IT)", name: "lead_it", widget: "text" }
-              - { label: "Testo introduttivo (EN)", name: "lead_en", widget: "text" }
-              - { label: "Riga località (IT)", name: "location_it", widget: "string" }
-              - { label: "Riga località (EN)", name: "location_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Testo introduttivo", name: "lead_it", widget: "text" }
+              - { label: "Riga località", name: "location_it", widget: "string" }
 
           - name: "newsletter"
             label: "Newsletter"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Occhiello (IT)", name: "eyebrow_it", widget: "string" }
-              - { label: "Occhiello (EN)", name: "eyebrow_en", widget: "string" }
-              - { label: "Titolo (IT)", name: "title_it", widget: "string" }
-              - { label: "Titolo (EN)", name: "title_en", widget: "string" }
-              - { label: "Testo (IT)", name: "lead_it", widget: "text" }
-              - { label: "Testo (EN)", name: "lead_en", widget: "text" }
-              - { label: "Bottone (IT)", name: "button_it", widget: "string" }
-              - { label: "Bottone (EN)", name: "button_en", widget: "string" }
-              - { label: "Nota finale (IT)", name: "fineprint_it", widget: "string" }
-              - { label: "Nota finale (EN)", name: "fineprint_en", widget: "string" }
+              - { label: "Occhiello", name: "eyebrow_it", widget: "string" }
+              - { label: "Titolo", name: "title_it", widget: "string" }
+              - { label: "Testo", name: "lead_it", widget: "text" }
+              - { label: "Bottone", name: "button_it", widget: "string" }
+              - { label: "Nota finale", name: "fineprint_it", widget: "string" }
 
           - name: "footer"
             label: "Piè di pagina"
             widget: "object"
             collapsed: true
             fields:
-              - { label: "Frase finale (IT)", name: "note_it", widget: "string" }
-              - { label: "Frase finale (EN)", name: "note_en", widget: "string" }
+              - { label: "Frase finale", name: "note_it", widget: "string" }
 
   - name: "site"
     label: "Foto del sito"

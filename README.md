@@ -1,13 +1,13 @@
 # Enza e basta — sito web
 
-One-page bilingual (🇮🇹 IT / 🇬🇧 EN) website for the chef brand **"Enza e basta"**.
+One-page Italian-only website for the chef brand **"Enza e basta"**.
 Punk-editorial poster style, fully responsive, no build step — plain HTML/CSS/JS.
 
 ## Struttura
 
 ```
 .
-├── index.html          # tutta la pagina (sezioni + contenuti bilingue)
+├── index.html          # tutta la pagina (sezioni + contenuti)
 ├── css/style.css       # stile completo (palette, layout, responsive)
 ├── js/script.js        # menu, scroll, toggle lingua, form mailto
 ├── js/reviews.js       # carosello recensioni (auto-scorrimento, frecce, drag/swipe)
@@ -22,7 +22,7 @@ Menu laterale con apri/chiudi (X + hamburger) e scroll fluido alle ancore.
 
 ## Lingua
 Ogni testo ha attributi `data-it` / `data-en` (e `data-it-ph` / `data-en-ph` per i placeholder).
-Il toggle **IT / EN** in alto a destra cambia la lingua via JavaScript. Default: italiano.
+Il sito è solo in italiano (dicembre 2026). Il toggle IT / EN è stato rimosso; i campi `_en` nei JSON restano ma non sono più usati. La SEO (meta e dati strutturati) resta anche in inglese.
 Per modificare un testo, basta editarlo direttamente in `index.html`.
 
 ## Font (self-hosted)

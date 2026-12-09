@@ -142,18 +142,9 @@
     });
   });
 
-  /* Default to Italian; only switch to English if the visitor's browser is
-     clearly set to English and hasn't already picked a language on this site. */
+  /* The site is Italian only. Old visits may have saved "en": drop it. */
   function detectLang() {
-    var saved;
-    try { saved = localStorage.getItem(LANG_STORAGE_KEY); } catch (e) { saved = null; }
-    if (saved === 'it' || saved === 'en') return saved;
-
-    var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
-    for (var i = 0; i < prefs.length; i++) {
-      if (/^en/i.test(prefs[i])) return 'en';
-      if (/^it/i.test(prefs[i])) return 'it';
-    }
+    try { localStorage.removeItem(LANG_STORAGE_KEY); } catch (e) { /* ignore */ }
     return 'it';
   }
 

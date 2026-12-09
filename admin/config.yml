@@ -62,6 +62,29 @@ collections:
                 required: false
                 hint: "Attiva quando il corso è pieno: compare la fascia SOLD OUT e sparisce il bottone per prenotare."
 
+  - name: "press"
+    label: "Parlano di noi (Press)"
+    files:
+      - name: "list"
+        label: "Articoli"
+        file: "content/press.json"
+        fields:
+          - name: "press"
+            label: "Articoli"
+            label_singular: "Articolo"
+            widget: "list"
+            max: 3
+            summary: "{{fields.outlet}} — {{fields.title}}"
+            hint: "Massimo 3 articoli. Con 1 la scheda è grande e centrata, con 2 o 3 si dividono lo spazio. Trascina per riordinare."
+            fields:
+              - { label: "Testata", name: "outlet", widget: "string", hint: "Es. Lungarno Firenze." }
+              - { label: "Titolo dell'articolo", name: "title", widget: "string" }
+              - { label: "Breve descrizione", name: "excerpt", widget: "text", required: false, hint: "Una o due frasi." }
+              - { label: "Data", name: "date", widget: "string", required: false, hint: "Formato AAAA-MM oppure AAAA-MM-GG. Es. 2026-12." }
+              - { label: "Link all'articolo", name: "url", widget: "string", required: false, hint: "Indirizzo completo, con https://" }
+              - { label: "Foto", name: "image", widget: "image", required: false, hint: "Facoltativa: senza foto compare il nome della testata." }
+              - { label: "Nascondi", name: "hidden", widget: "boolean", default: false, required: false, hint: "Attiva per togliere l'articolo dal sito senza cancellarlo." }
+
   - name: "reviews"
     label: "Recensioni"
     files:

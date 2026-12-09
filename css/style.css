@@ -1436,3 +1436,89 @@ body.modal-open{overflow:hidden;}
   .hero{padding:82px 5vw 44px;}
   .section-title{font-size:clamp(2.2rem,11vw,3.2rem);}
 }
+
+/* =========================================================
+   PARLANO DI NOI / PRESS (sopra le Recensioni, stesso rosso)
+   Inverse of the course posters: paper cards on red. The grid
+   adapts to 1, 2 or 3 articles through data-count (set by press.js).
+   ========================================================= */
+.press{
+  background:var(--amethyst);
+  color:#fff;padding:96px 6vw 56px;
+}
+.press[hidden]{display:none;}
+/* Press and Recensioni share one "Dicono di me" eyebrow */
+.press:not([hidden]) + .recensioni{padding-top:48px;}
+.press:not([hidden]) + .recensioni .eyebrow{display:none;}
+.press-grid{
+  list-style:none;margin:0 auto;padding:4px 12px 12px 4px;
+  display:grid;gap:28px;
+  max-width:1120px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.press-grid[data-count="1"]{max-width:860px;grid-template-columns:1fr;}
+.press-grid[data-count="2"]{max-width:960px;grid-template-columns:repeat(2,minmax(0,1fr));}
+.press-item{display:flex;}
+.press-card{
+  flex:1;display:flex;flex-direction:column;
+  background:var(--paper);color:var(--violet);
+  border:4px solid var(--paper);border-radius:12px;overflow:hidden;
+  box-shadow:6px 6px 0 rgba(34,14,15,.55);
+  text-decoration:none;
+  transform:rotate(-1.2deg);
+  transition:transform .2s;
+}
+.press-item:nth-child(even) .press-card{transform:rotate(1.2deg);}
+a.press-card:hover,a.press-card:focus-visible{transform:rotate(0deg) translateY(-3px);}
+.press-card:focus-visible{outline:3px solid var(--paper);outline-offset:4px;}
+.press-card-media{
+  position:relative;aspect-ratio:16/10;overflow:hidden;
+  background:var(--violet);border-radius:8px 8px 0 0;
+  display:flex;align-items:center;justify-content:center;
+}
+.press-card-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.9);}
+/* no photo: the outlet name, set big like a newspaper masthead */
+.press-card-masthead{
+  font-family:var(--display);text-transform:uppercase;
+  font-size:clamp(1.6rem,3.2vw,2.6rem);line-height:1;letter-spacing:.02em;
+  color:var(--paper);text-align:center;padding:0 22px;
+  transform:rotate(-3deg);
+  text-shadow:3px 3px 0 rgba(0,0,0,.35);
+}
+.press-card-body{display:flex;flex-direction:column;gap:8px;padding:20px 22px 24px;flex:1;}
+.press-card-outlet{
+  margin:0;font-family:var(--display);font-size:.85rem;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--amethyst);
+}
+.press-card-date{color:var(--violet);opacity:.7;}
+.press-card-body h3{
+  margin:0;font-family:var(--display);text-transform:uppercase;
+  font-size:1.45rem;line-height:1.08;
+}
+.press-card-excerpt{margin:0;font-size:1rem;line-height:1.5;}
+.press-card-cta{
+  margin-top:auto;padding-top:8px;
+  font-family:var(--display);font-size:.95rem;letter-spacing:.03em;
+  text-transform:uppercase;color:var(--amethyst);
+}
+/* one article: a wide horizontal card */
+.press-grid[data-count="1"] .press-card{flex-direction:row;}
+.press-grid[data-count="1"] .press-card-media{flex:0 0 42%;aspect-ratio:auto;min-height:260px;border-radius:8px 0 0 8px;}
+.press-grid[data-count="1"] .press-card-body{padding:30px 32px;justify-content:center;}
+.press-grid[data-count="1"] .press-card-body h3{font-size:2rem;}
+.press-grid[data-count="1"] .press-card-excerpt{font-size:1.1rem;}
+@media (max-width:900px){
+  .press-grid[data-count="3"]{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (max-width:620px){
+  .press{padding:88px 5vw 44px;}
+  .press-grid,.press-grid[data-count]{grid-template-columns:1fr;gap:24px;padding:0 6px 6px 0;}
+  .press-card,.press-item:nth-child(even) .press-card{transform:none;}
+  .press-grid[data-count="1"] .press-card{flex-direction:column;}
+  .press-grid[data-count="1"] .press-card-media{flex:none;aspect-ratio:16/10;min-height:0;border-radius:8px 8px 0 0;}
+  .press-grid[data-count="1"] .press-card-body{padding:20px 22px 24px;}
+  .press-grid[data-count="1"] .press-card-body h3{font-size:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  .press-card,.press-item:nth-child(even) .press-card{transform:none;transition:none;}
+}

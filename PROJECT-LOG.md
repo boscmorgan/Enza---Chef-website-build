@@ -1,5 +1,12 @@
 # Project Log
 
+## 2026-12-09
+
+- Added "Press" section (Parlano di noi) above Recensioni, under the shared "Dicono di me" eyebrow. Content in `content/press.json`, max 3 articles, layout adapts to 1, 2 or 3. New Sveltia collection "Parlano di noi (Press)".
+- First article: Lungarno Firenze, "Come sta la cucina vegetale a Firenze" (December 2026). The article page could not be fetched from the build session, so the description is a placeholder to correct in Sveltia.
+- Press photo `images/FOTO/PRESS_LUNGARNO_ENZA_CUCINA.webp` added. Signed consent confirmed by the client.
+- Site made Italian only: IT/EN toggle removed from index and updates pages, language forced to Italian, EN fields removed from Sveltia. English SEO meta and structured data kept. Old `_en` values remain in the JSON files but are unused.
+
 ## 2026-06-24
 
 - Ran full local browser QA (served at http://127.0.0.1:8128). Verified: hero renders complete, side-menu anchor navigation (smooth scroll), Chi Sono "Espandi/Riduci" toggle, IT/EN language toggle (copy swaps, expand state + label preserved, no schwa in EN), Instagram + Google Maps links (hrefs correct), images load, mobile (414 px) and desktop (1440 px) layouts.

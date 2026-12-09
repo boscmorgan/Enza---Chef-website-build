@@ -1476,7 +1476,7 @@ a.press-card:hover,a.press-card:focus-visible{transform:rotate(0deg) translateY(
   background:var(--violet);border-radius:8px 8px 0 0;
   display:flex;align-items:center;justify-content:center;
 }
-.press-card-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.9);}
+.press-card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(.9);}
 /* no photo: the outlet name, set big like a newspaper masthead */
 .press-card-masthead{
   font-family:var(--display);text-transform:uppercase;

@@ -37,7 +37,7 @@
     var tag = url ? 'a' : 'div';
     var attrs = url ? ' href="' + esc(url) + '" target="_blank" rel="noopener"' : '';
     var media = p.image
-      ? '<img src="' + esc(p.image) + '" alt="" loading="lazy">'
+      ? '<img src="' + esc(p.image) + '" alt="' + esc(p.image_alt || ("Enza in cucina, foto dall'articolo di " + p.outlet)) + '" loading="lazy">'
       : '<span class="press-card-masthead" aria-hidden="true">' + esc(p.outlet) + '</span>';
     var date = formatDate(p.date);
     return '<li class="press-item"><' + tag + ' class="press-card"' + attrs + '>' +

@@ -4,7 +4,7 @@
 
 - Added "Press" section (Parlano di noi) above Recensioni, under the shared "Dicono di me" eyebrow. Content in `content/press.json`, max 3 articles, layout adapts to 1, 2 or 3. New Sveltia collection "Parlano di noi (Press)".
 - First article: Lungarno Firenze, "Come sta la cucina vegetale a Firenze" (December 2026). The article page could not be fetched from the build session, so the description is a placeholder to correct in Sveltia.
-- Press photo `images/FOTO/PRESS_LUNGARNO_ENZA_CUCINA.webp` added. Signed consent confirmed by the client.
+- Press photo `images/FOTO/PRESS_LUNGARNO_ENZA_CUCINA.webp` added. Enza's own photo (not Lungarno's). Signed consent confirmed by the client.
 - Site made Italian only: IT/EN toggle removed from index and updates pages, language forced to Italian, EN fields removed from Sveltia. English SEO meta and structured data kept. Old `_en` values remain in the JSON files but are unused.
 
 ## 2026-06-24

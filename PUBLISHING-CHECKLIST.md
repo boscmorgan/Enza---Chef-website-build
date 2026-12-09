@@ -15,7 +15,7 @@
 | `images/food-2.jpg` | To verify | Needed | Confirm no identifiable people or get consent. |
 | `images/food-3.jpg` | To verify | Needed | Confirm no identifiable people or get consent. |
 | `images/poster.jpg` | To verify | Needed | Confirm rights before publishing. |
-| `images/FOTO/PRESS_LUNGARNO_ENZA_CUCINA.webp` | Enza | Signed (confirmed by client 2026-12-09) | Press card, Lungarno Firenze article. Consent file location not recorded yet. |
+| `images/FOTO/PRESS_LUNGARNO_ENZA_CUCINA.webp` | Enza | Signed (confirmed by client 2026-12-09) | Enza's own photo, not from Lungarno. Used on the Lungarno Firenze press card. |
 
 Record signed consent file names/locations here before launch.
 
